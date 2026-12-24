@@ -69,7 +69,16 @@ const Shorten = () => {
 
       // Check whether API says generation was successful
       if (response.ok && result.success === true) {
-        setMessage("Your short URL has been generated successfully! 🎉")
+        toast(' URL Genereated Successfully ', {
+        position: "top-right",
+        autoClose: 2500,
+        hideProgressBar: false,
+        closeOnClick: false,
+        pauseOnHover: true,
+        draggable: true,
+        progress: undefined,
+        theme: "light",
+      });
 
         setUrl("")
         setShorturl("")

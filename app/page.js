@@ -30,7 +30,7 @@ const Home = () => {
         {/* Subtitle */}
         <p className="mt-6 max-w-2xl text-lg leading-relaxed text-slate-600 sm:text-xl">
           Linkly is a simple and fast URL shortener that turns long,
-          complicated URLs into short and easy-to-share links.
+          complicated URLs into short links.
         </p>
 
         {/* CTA Buttons */}
