@@ -1,4 +1,4 @@
-import clientPromise from "@/app/lib/mongodb.js"
+import clientPromise from "@/lib/mongodb.js"
 import { ObjectId } from "mongodb"
 
 // POST - Generate a new short URL
