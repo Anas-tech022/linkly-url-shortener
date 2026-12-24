@@ -4,8 +4,8 @@ import { MongoClient } from "mongodb";
 const uri = process.env.MONGODB_URI; // MongoDB connection string from .env
 const options = {};
 
-let client;
-let clientPromise;
+var client;
+var clientPromise;
 
 // Ensure we reuse the connection in development to avoid multiple instances
 if (!process.env.MONGODB_URI) {
@@ -24,5 +24,6 @@ if (process.env.NODE_ENV === "development") {
   client = new MongoClient(uri, options);
   clientPromise = client.connect();
 }
+console.log(clientPromise);
 
 export default clientPromise;
