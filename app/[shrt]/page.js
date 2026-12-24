@@ -1,5 +1,5 @@
 import { redirect } from "next/navigation"
-import clientPromise from "@/lib/mongodb.js"
+import clientPromise from "../../lib/mongodb"
 export const dynamic = "force-dynamic"
 
 export default async function Page({ params }) {
